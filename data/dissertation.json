@@ -30,7 +30,8 @@
         "label": "Facilitate access to trusted information",
         "problem": "Citizens trust local election officials more than any other source of election information. Yet the reach of these officials is limited, and little is known about how AI tools that extend it affect the voters who use them.",
         "intervention": "Give voters conversational access to official election information through a chatbot, and compare it with self-directed search over the same official sources and with no access.",
-        "outcome": "Access to official information should improve voter knowledge, trust, and beliefs about elections and ease their concerns. Comparing the chatbot with search shows whether talking to AI adds benefits beyond what voters could find on their own."
+        "outcome": "Both the chatbot and search improved knowledge of election procedures, and the chatbot also eased the election concerns of participants. Neither increased trust in elections, and the chatbot showed no measurable advantage over search.",
+        "outcomeLabel": "Finding"
       }
     ]
   },
@@ -195,10 +196,10 @@
     {
       "dimension": "Access to Civic Information",
       "question": "Can a civic AI chatbot improve access to official election information, and in turn, knowledge of voting procedures and trust in elections?",
-      "title": "Conversational AI and Voter Trust: Experiment on Delivering Official Election Information",
-      "authors": "Do Won Kim, Giovanni Luca Ciampaglia, Cody Buntain, Riley Lankes, Patrick Wu",
-      "status": "Dissertation Chapter 3: planned 3-arm RCT, Nov. 2026 midterms, Montgomery County, MD",
-      "summary": "A three-arm randomized experiment during the 2026 midterms in Montgomery County, Maryland, comparing conversational access to official election information through a chatbot with self-directed search over the same official sources and with no access, on voter knowledge, trust, concerns, and beliefs about elections.",
+      "title": "AI Chatbots Grounded in Official Sources Inform and Reassure Voters but Are No Quick Fix for Trust in Elections",
+      "authors": "Do Won Kim, Riley Lankes, Patrick Wu, Giovanni Luca Ciampaglia, Cody Buntain",
+      "status": "Dissertation Chapter 3: 3-arm RCT, Nov. 2026 midterms, Montgomery County, MD",
+      "summary": "A preregistered three-arm randomized experiment with 1,008 residents of Montgomery County, Maryland, during the 2026 midterms, comparing access to official election information through a chatbot with self-directed search over the same sources and with no access. Both tools improved knowledge of election procedures, and the chatbot also reduced the strength of participant concerns, but neither increased trust, reduced belief in election conspiracy claims, or affected political participation. The chatbot had no measurable advantage over search, and no effects were detectable after Election Day.",
       "links": [],
       "toolFirst": true,
       "tool": {
@@ -211,6 +212,13 @@
         ]
       },
       "presentations": [
+        {
+          "kind": "Talk",
+          "venue": "ZeitGEIS 2026, Global Elections and Information Security (GEIS) Research Group",
+          "url": "https://geis.info.umd.edu/zeitgeis-2026/",
+          "location": "Washington, DC, USA",
+          "date": "Dec. 2026"
+        },
         {
           "kind": "Poster",
           "venue": "International Conference on Computational Social Science (IC2S2)",

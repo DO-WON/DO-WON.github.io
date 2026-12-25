@@ -794,6 +794,7 @@ main {
 
 .page-eyebrow + .page-title {
   margin-top: 0.2rem;
+  font-size: 1.85rem; /* keeps the dissertation title on one line on desktop */
   line-height: 1.25;
 }
 
